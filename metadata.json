@@ -1,0 +1,6 @@
+{
+  "name": "LedgerParse — Invoice & Receipt Extractor",
+  "description": "Structured invoice and receipt data extraction with deterministic accounting validation, live editing, 15-sample benchmark, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
